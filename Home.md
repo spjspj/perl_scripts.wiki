@@ -29,7 +29,8 @@ etc
 ### STEP 2) Edit dl_face.bat and modify all wget_image to be wget_image_test_force
 * You can then use notepad or gvim or whatever to open up get_all_face_cards.bat
 
-### STEP 3) GO AND DO STEP 99!! (aka make the 200 odd directories like AER, ZEN, ZNR that the face images will be copied into)
+### STEP 3) GO AND DO STEP 99!! 
+* aka make the 200 odd directories like AER, ZEN, ZNR that the face images will be copied into
 
 ### STEP 4) So, now, run a test script to make sure that cut.pl is actually working and downloading the FACE image file correctly:
 echo "1" | cut.pl stdin "http://mtgoclientdepot.onlinegaming.wizards.com/Graphics/Cards/Pics/415142_typ_reg_sty_010.jpg" "ZNR\Throne of Makindi.jpg" wget_image_test_force
