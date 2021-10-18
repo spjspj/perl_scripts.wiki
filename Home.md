@@ -33,7 +33,7 @@ etc
 * aka make the 200 odd directories like AER, ZEN, ZNR that the face images will be copied into
 
 ### STEP 4) So, now, run a test script to make sure that cut.pl is actually working and downloading the FACE image file correctly:
-echo "1" | cut.pl stdin "http://mtgoclientdepot.onlinegaming.wizards.com/Graphics/Cards/Pics/415142_typ_reg_sty_010.jpg" "ZNR\Throne of Makindi.jpg" wget_image_test_force
+`echo "1" | cut.pl stdin "http://mtgoclientdepot.onlinegaming.wizards.com/Graphics/Cards/Pics/415142_typ_reg_sty_010.jpg" "ZNR\Throne of Makindi.jpg" wget_image_test_force`
 
 (Note, output should look like this):
 ```
