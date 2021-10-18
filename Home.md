@@ -1,5 +1,17 @@
 # Download XMage FACE images
 
+## Precursor steps
+### IMPORTANT!
+* Go to the directory where modo is installed. Look for the .xml files and copy all of them to where you put the perl files.
+
+## Brief overview
+* Make sure you did the precursor step
+* Run get_mtgo_artids.pl and redirect the 'echo.*cut.pl' type statements out to a batch file called dl_face.bat
+* Change wget_image to wget_image_test_force in the resultant dl_face.bat file (both will work but wget_image_test_force cycles thru all known variants of the image and then downloads the biggest possible image for the best quality).
+* Run the bat file - will take around 24 hours..
+* Copy all the directories that are created (ones like AER etc) to $XMAGE_IMAGES_DIR/FACE/
+* Ensure that you have MTGO Rendering option enabled inside xmage.
+
 ### STEP 1) When you run get_mtgo_artids.pl, you should run it like the following:
 
 (From a cmd prompt):
