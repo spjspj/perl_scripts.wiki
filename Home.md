@@ -9,7 +9,7 @@ cd D:\perl_programs\modo_2021
 get_mtgo_artids.pl | find /I "echo" > dl_face.bat
 ```
 
-(Note the output from get_mtgo_artids.pl should have "Finished reading ~24300 names" or else you don't have all the correct xml files from modo)
+(Note the unfiltered output from get_mtgo_artids.pl should have "Finished reading ~24300 names" or else you don't have all the correct xml files from modo)
 ```
 D:\perl_programs\modo_2021>get_mtgo_artids.pl
 Finished reading 24205 names
