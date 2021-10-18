@@ -70,9 +70,9 @@ get_mtgo_artids.pl | find /I "copy" > cp_face.bat
 
 ### STEP 9) Copy all the 200+ directories you made across
 * Check that all the directories have images in them 
-1 You should have a file after this step called  d:\xmage_images\FACE\ZNR\Throne of Makindi.jpg
+1.  You should have a file after this step called  d:\xmage_images\FACE\ZNR\Throne of Makindi.jpg
 * Copy the directories and contents across to d:\xmage_images\FACE\
-1 You should have a file after this step called  d:\xmage_images\FACE\ZNR\Throne of Makindi.jpg
+1.  You should have a file after this step called  d:\xmage_images\FACE\ZNR\Throne of Makindi.jpg
 
 ```
 D:\perl_programs\modo_2021>dir "d:\xmage_images\FACE\ZNR\Throne of Makindi.jpg"
