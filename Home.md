@@ -52,6 +52,7 @@ D:\perl_programs\modo_2021>dir dl_face.bat
  Directory of D:\perl_programs\modo_2021
 18/10/2021  19:52         4,656,605 dl_face.bat
 ```
+... 24 hours later..
 
 ### STEP 6) Rerun the get_mtgo_artids.pl script and get out the copy commands
 
