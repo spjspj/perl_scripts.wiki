@@ -1,6 +1,6 @@
 # Download XMage FACE images
 
-STEP 1) When you run get_mtgo_artids.pl, you should run it like the following:
+### STEP 1) When you run get_mtgo_artids.pl, you should run it like the following:
 
 (From a cmd prompt):
 ```
@@ -26,12 +26,12 @@ Plains;ZNR;413279;020
 etc
 ```
 
-STEP 2) Edit dl_face.bat and modify all wget_image to be wget_image_test_force
-  * You can then use notepad or gvim or whatever to open up get_all_face_cards.bat
+### STEP 2) Edit dl_face.bat and modify all wget_image to be wget_image_test_force
+* You can then use notepad or gvim or whatever to open up get_all_face_cards.bat
 
-STEP 3) GO AND DO STEP 99!! (aka make the 200 odd directories like AER, ZEN, ZNR that the face images will be copied into)
+### STEP 3) GO AND DO STEP 99!! (aka make the 200 odd directories like AER, ZEN, ZNR that the face images will be copied into)
 
-STEP 4) So, now, run a test script to make sure that cut.pl is actually working and downloading the FACE image file correctly:
+### STEP 4) So, now, run a test script to make sure that cut.pl is actually working and downloading the FACE image file correctly:
 echo "1" | cut.pl stdin "http://mtgoclientdepot.onlinegaming.wizards.com/Graphics/Cards/Pics/415142_typ_reg_sty_010.jpg" "ZNR\Throne of Makindi.jpg" wget_image_test_force
 
 (Note, output should look like this):
@@ -45,14 +45,14 @@ Save in ZNR\Throne of Makindi.jpg
 http://mtgoclientdepot.onlinegaming.wizards.com/Graphics/Cards/Pics/415142_typ_reg_sty_010.jpg >>> ZNR\Throne of Makindi.jpg
 ```
 
-STEP 5) Run the download batch file.  
+### STEP 5) Run the download batch file.  
 ```
 D:\perl_programs\modo_2021>dir dl_face.bat
  Directory of D:\perl_programs\modo_2021
 18/10/2021  19:52         4,656,605 dl_face.bat
 ```
 
-STEP 6) Rerun the get_mtgo_artids.pl script and get out the copy commands
+### STEP 6) Rerun the get_mtgo_artids.pl script and get out the copy commands
 
 ```
 d:
@@ -60,12 +60,17 @@ cd D:\perl_programs\modo_2021
 get_mtgo_artids.pl | find /I "copy" > cp_face.bat
 ```
 
-STEP 7) Run the cp_face.bat command to put a copy of all the duplicate FACE images into the appropritate spot.
+### STEP 7) Run the cp_face.bat 
+* This will put copy of all the duplicate FACE images into the appropritate spot.
 
-STEP 8) Make a directory called FACE in your xmage_images directory  (mine is d:\xmage_images, so I made a directory d:\xmage_images\FACE\)
+### STEP 8) Make a directory called FACE in your xmage_images 
+* For example, my xmage_images directory is d:\xmage_images, so I made a directory d:\xmage_images\FACE\)
 
-STEP 9) Copy all the 200+ directories you made below (hopefully with the FACE images in them now) across to d:\xmage_images\FACE\
-so you for example should have a file after this step called  d:\xmage_images\FACE\ZNR\Throne of Makindi.jpg
+### STEP 9) Copy all the 200+ directories you made across
+* Check that all the directories have images in them 
+1 You should have a file after this step called  d:\xmage_images\FACE\ZNR\Throne of Makindi.jpg
+* Copy the directories and contents across to d:\xmage_images\FACE\
+1 You should have a file after this step called  d:\xmage_images\FACE\ZNR\Throne of Makindi.jpg
 
 ```
 D:\perl_programs\modo_2021>dir "d:\xmage_images\FACE\ZNR\Throne of Makindi.jpg"
@@ -74,10 +79,7 @@ D:\perl_programs\modo_2021>dir "d:\xmage_images\FACE\ZNR\Throne of Makindi.jpg"
 30/07/2021  09:28            18,133 Throne of Makindi.jpg
 ```
 
-
-
-
-STEP 99) You have to make the directories as well (so you can run these commands when you're in the directory with get_mtgo_artids.pl as well)
+### STEP 99) You have to make the directories as well (so you can run these commands when you're in the directory with get_mtgo_artids.pl as well)
 ```
 mkdir 10E
 mkdir 2ED
@@ -290,4 +292,3 @@ mkdir ZNC
 mkdir ZNE
 mkdir ZNR
 ```
-
