@@ -66,12 +66,12 @@ get_mtgo_artids.pl | find /I "copy" > cp_face.bat
 * This will put copy of all the duplicate FACE images into the appropritate spot.
 
 ### STEP 8) Make a directory called FACE in your xmage_images 
-* For example, my xmage_images directory is d:\xmage_images, so I made a directory d:\xmage_images\FACE\)
+* For example, my xmage_images directory is d:\xmage_images, so I made a directory d:\xmage_images\FACE
 
 ### STEP 9) Copy all the 200+ directories you made across
 * Check that all the directories have images in them 
 1.  You should have a file at this point called: D:\perl_programs\modo_2021\ZNR\Throne of Makindi.jpg
-* Copy the directories and contents across to d:\xmage_images\FACE\
+* Copy the directories and contents across to d:\xmage_images\FACE
 1.  You should have a file after copying the directories and contents called:  d:\xmage_images\FACE\ZNR\Throne of Makindi.jpg
 
 ```
